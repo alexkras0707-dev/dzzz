@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Result Page</title>
+</head>
+<body>
+  <div class="container">
+    <div class="content">
+      <div class="logo">
+        <img src="https://svgshare.com/i/_go.svg" alt="" />
+      </div>
+
+      <div class="image"></div>
+
+      <div class="text">
+        Start for free & get <br />
+        attractive offers today !
+      </div>
+    </div>
+
+    <form>
+      <div class="title">User Data</div>
+
+      <div>
+        <label>User Name:</label>
+        <p id="out-username"></p>
+      </div>
+
+      <div>
+        <label>Email:</label>
+        <p id="out-email"></p>
+      </div>
+
+      <div>
+        <label>Password:</label>
+        <p id="out-password"></p>
+      </div>
+
+      <button type="button" onclick="window.location.href='index.html'">
+        Back
+      </button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById("out-username").innerText =
+      localStorage.getItem("username");
+    document.getElementById("out-email").innerText =
+      localStorage.getItem("email");
+    document.getElementById("out-password").innerText =
+      localStorage.getItem("password");
+  </script>
+</body>
+</html>
